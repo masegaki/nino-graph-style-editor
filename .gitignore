@@ -1,0 +1,14 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Igor generated or local-only files
+*.pxp
+*.pxt
+*.uxp
+*.ibw
+*.h5
+*.tmp
+*.bak
+
